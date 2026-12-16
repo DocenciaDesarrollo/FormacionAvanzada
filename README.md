@@ -26,3 +26,5 @@ Evaluar el progreso de los participantes.
 He definido criterios de evaluación claros e inequívocos, con los que evaluar tanto los resultados de las actividades prácticas como el desarrollo profesional del alumnado. El sistema para monitorear el progreso del alumnado está planificado. Se les proporciona, a lo largo del programa, retroalimentación continua y oportunidades de mejora, con una frecuencia semanal.
 He definido criterios de evaluación con los que evaluar los resultados de las actividades prácticas y el desarrollo profesional del alumnado. El sistema para monitorear el progreso del alumnado está planificado. Se les proporciona, a lo largo del programa, retroalimentación y oportunidades de mejora, con una frecuencia mensual.
 No he definido la manera de evaluar el progreso de los participantes. 
+
+enlace a la presentacion: https://canva.link/oljvfb4nbyrzru9
